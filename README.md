@@ -1,3 +1,5 @@
+
+
 # 工程开发说明
 已经引入 dayjs包 
 ## 工作流
@@ -47,8 +49,7 @@
 
 ### 安装
 
-```
-
+```bash
 运行安装命令
 npm i 或 npm install
 ```
@@ -57,8 +58,9 @@ npm i 或 npm install
 
 1、开发环境（非mock）
 
-```
+```bash
 npm run dev
+```
 
 
 ### 路由
@@ -74,8 +76,3 @@ npm run dev
 ### 工程命名规范建议
 
 在路径src/views下新建自己的开发模块，例如:PerformancePreview
-
-
-
-
-
